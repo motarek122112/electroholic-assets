@@ -47,3 +47,8 @@ border:1px solid rgba(255,255,255,.08)}
   .eh-sheet-filters .eh-products__list{max-height:38vh}
   .eh-fidelity{bottom:72px}
 }
+
+@media (max-width: 899px){
+  .eh-garage:has(.eh-buildpanel.is-open) .eh-fidelity{display:none}
+  .eh-buildpanel.is-open .eh-buildpanel__headfull{padding-inline:0}
+}
