@@ -1,0 +1,613 @@
+{
+  "version": "1.0.0",
+  "vehicles": [
+    {
+      "id": "lc76",
+      "name_ar": "تويوتا لاند كروزر 76",
+      "name_en": "Toyota Land Cruiser 76",
+      "make": "Toyota",
+      "body": "wagon",
+      "dims": {
+        "l": 4.87,
+        "w": 1.87,
+        "h": 1.95
+      },
+      "glb": "https://cdn.jsdelivr.net/gh/motarek122112/electroholic-assets@v11/vehicles/toyota-land-cruiser-76-hd.glb",
+      "lods": {
+        "mobile": "https://cdn.jsdelivr.net/gh/motarek122112/electroholic-assets@v8/vehicles/toyota-land-cruiser-76.glb"
+      },
+      "credit": "\"Toyota Land Cruiser 2016 شاص 76\" by DR1KING100K, CC-BY-4.0, via Sketchfab",
+      "slots": [
+        "roof_front",
+        "roof_rear",
+        "roof_full",
+        "rear_door",
+        "cabin_left",
+        "cabin_right",
+        "bumper_front",
+        "bumper_rear",
+        "interior_floor"
+      ]
+    },
+    {
+      "id": "wrangler",
+      "name_ar": "جيب رانجلر",
+      "name_en": "Jeep Wrangler Sport S",
+      "make": "Jeep",
+      "body": "wagon",
+      "dims": {
+        "l": 4.33,
+        "w": 1.87,
+        "h": 1.85
+      },
+      "glb": "https://cdn.jsdelivr.net/gh/motarek122112/electroholic-assets@v17/vehicles/jeep-wrangler-sport-s-1941.glb",
+      "lods": {
+        "mobile": ""
+      },
+      "credit": "\"Jeep Wrangler Sport S 1941 (2025)\" by geyges, Sketchfab Standard licence",
+      "slots": [
+        "roof_front",
+        "roof_rear",
+        "roof_full",
+        "rear_door",
+        "cabin_left",
+        "cabin_right",
+        "bumper_front",
+        "bumper_rear",
+        "interior_floor"
+      ]
+    },
+    {
+      "id": "patrol-y62",
+      "name_ar": "نيسان باترول Y62",
+      "name_en": "Nissan Patrol Y62",
+      "make": "Nissan",
+      "body": "wagon",
+      "dims": {
+        "l": 5.17,
+        "w": 1.99,
+        "h": 1.95
+      },
+      "glb": "",
+      "lods": {
+        "mobile": ""
+      },
+      "credit": "Placeholder geometry — vehicle GLB not yet sourced",
+      "slots": [
+        "roof_front",
+        "roof_rear",
+        "roof_full",
+        "rear_door",
+        "cabin_left",
+        "cabin_right",
+        "bumper_front",
+        "bumper_rear",
+        "interior_floor"
+      ]
+    },
+    {
+      "id": "hilux",
+      "name_ar": "تويوتا هايلكس",
+      "name_en": "Toyota Hilux",
+      "make": "Toyota",
+      "body": "pickup",
+      "dims": {
+        "l": 5.33,
+        "w": 1.85,
+        "h": 1.81
+      },
+      "glb": "",
+      "lods": {
+        "mobile": ""
+      },
+      "credit": "Placeholder geometry — vehicle GLB not yet sourced",
+      "slots": [
+        "bed_left",
+        "bed_right",
+        "bed_floor",
+        "roof_front",
+        "roof_rear",
+        "roof_full",
+        "rear_door",
+        "cabin_left",
+        "cabin_right",
+        "bumper_front",
+        "bumper_rear",
+        "interior_floor"
+      ]
+    },
+    {
+      "id": "f150",
+      "name_ar": "فورد F-150",
+      "name_en": "Ford F-150",
+      "make": "Ford",
+      "body": "pickup",
+      "dims": {
+        "l": 5.89,
+        "w": 2.03,
+        "h": 1.95
+      },
+      "glb": "",
+      "lods": {
+        "mobile": ""
+      },
+      "credit": "Placeholder geometry — vehicle GLB not yet sourced",
+      "slots": [
+        "bed_left",
+        "bed_right",
+        "bed_floor",
+        "roof_front",
+        "roof_rear",
+        "roof_full",
+        "rear_door",
+        "cabin_left",
+        "cabin_right",
+        "bumper_front",
+        "bumper_rear",
+        "interior_floor"
+      ]
+    },
+    {
+      "id": "tank-300",
+      "name_ar": "تانك 300",
+      "name_en": "Tank 300",
+      "make": "GWM",
+      "body": "wagon",
+      "dims": {
+        "l": 4.76,
+        "w": 1.93,
+        "h": 1.9
+      },
+      "glb": "",
+      "lods": {
+        "mobile": ""
+      },
+      "credit": "Placeholder geometry — vehicle GLB not yet sourced",
+      "slots": [
+        "roof_front",
+        "roof_rear",
+        "roof_full",
+        "rear_door",
+        "cabin_left",
+        "cabin_right",
+        "bumper_front",
+        "bumper_rear",
+        "interior_floor"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "drawer-system",
+      "name_ar": "نظام أدراج الصندوق",
+      "name_en": "Pickup bed drawer system",
+      "category": "storage",
+      "slot": "bed_floor",
+      "fits": [
+        "wrangler",
+        "hilux",
+        "f150"
+      ],
+      "size": [
+        1,
+        0.25,
+        0.9
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-drawer-system.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "bed_floor"
+      ],
+      "shape": "drawer"
+    },
+    {
+      "id": "alu-floor",
+      "name_ar": "أرضية ألمنيوم للصندوق",
+      "name_en": "Aluminium bed floor",
+      "category": "storage",
+      "slot": "bed_floor",
+      "fits": [
+        "wrangler",
+        "hilux",
+        "f150"
+      ],
+      "size": [
+        1.4,
+        0.02,
+        1
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-alu-floor.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "bed_floor"
+      ],
+      "shape": "tray"
+    },
+    {
+      "id": "camper",
+      "name_ar": "كامبر",
+      "name_en": "Slide-on camper",
+      "category": "camp",
+      "slot": "bed_floor",
+      "fits": [
+        "wrangler",
+        "hilux",
+        "f150"
+      ],
+      "size": [
+        2,
+        1.35,
+        1.8
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-camper.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "bed_floor",
+        "roof_full"
+      ],
+      "shape": "camper"
+    },
+    {
+      "id": "caravan",
+      "name_ar": "كارافان",
+      "name_en": "Caravan",
+      "category": "camp",
+      "slot": null,
+      "fits": [
+        "wrangler"
+      ],
+      "size": [
+        5.2,
+        2.4,
+        2.3
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-caravan.jpg",
+      "price": null,
+      "install_minutes": null,
+      "shape": "caravan"
+    },
+    {
+      "id": "roof-tent",
+      "name_ar": "خيمة سطح",
+      "name_en": "Roof tent",
+      "category": "camp",
+      "slot": "roof_full",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        2,
+        0.32,
+        1.3
+      ],
+      "offset": [
+        0,
+        -0.04,
+        0
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-roof-tent.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "roof_full",
+        "roof_front",
+        "roof_rear"
+      ],
+      "shape": "tent"
+    },
+    {
+      "id": "roof-rack",
+      "name_ar": "حمالة سطح",
+      "name_en": "Roof rack",
+      "category": "roof",
+      "slot": "roof_full",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        1.9,
+        0.12,
+        1.5
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-roof-rack.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "roof_full"
+      ],
+      "shape": "rack"
+    },
+    {
+      "id": "awning",
+      "name_ar": "مظلة جانبية",
+      "name_en": "Side awning",
+      "category": "camp",
+      "slot": "cabin_right",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        2.2,
+        0.14,
+        0.14
+      ],
+      "offset": [
+        0,
+        0.41,
+        -0.08
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-awning.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "cabin_right"
+      ],
+      "shape": "awning"
+    },
+    {
+      "id": "mag-table",
+      "name_ar": "طاولة قابلة للطي مغناطيسية",
+      "name_en": "Magnetic folding table",
+      "category": "camp",
+      "slot": "cabin_right",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        0.6,
+        0.04,
+        0.4
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-mag-table.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "cabin_right"
+      ],
+      "shape": "table"
+    },
+    {
+      "id": "storage-box",
+      "name_ar": "صندوق تخزين",
+      "name_en": "Storage box",
+      "category": "storage",
+      "slot": "bed_left",
+      "fits": [
+        "wrangler",
+        "hilux",
+        "f150"
+      ],
+      "size": [
+        0.9,
+        0.42,
+        0.45
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-storage-box.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "bed_left"
+      ],
+      "shape": "box"
+    },
+    {
+      "id": "jerry-can",
+      "name_ar": "جركل بنزين",
+      "name_en": "Jerry can",
+      "category": "storage",
+      "slot": "rear_door",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        0.35,
+        0.47,
+        0.17
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-jerry-can.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "rear_door"
+      ],
+      "shape": "can"
+    },
+    {
+      "id": "fridge-slide",
+      "name_ar": "قاعدة ثلاجة منزلقة",
+      "name_en": "Fridge slide",
+      "category": "storage",
+      "slot": "bed_floor",
+      "fits": [
+        "wrangler",
+        "hilux",
+        "f150",
+        "lc76",
+        "patrol-y62"
+      ],
+      "size": [
+        0.75,
+        0.1,
+        0.45
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-fridge-slide.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "bed_floor"
+      ],
+      "shape": "tray"
+    },
+    {
+      "id": "light-bar",
+      "name_ar": "بار إضاءة EHK",
+      "name_en": "EHK light bar",
+      "category": "lighting",
+      "slot": "roof_front",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        1.2,
+        0.09,
+        0.09
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-light-bar.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "roof_front"
+      ],
+      "shape": "bar"
+    },
+    {
+      "id": "light-pods",
+      "name_ar": "إضاءات EHK",
+      "name_en": "EHK light pods",
+      "category": "lighting",
+      "slot": "bumper_front",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        0.42,
+        0.12,
+        0.09
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-light-pods.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "bumper_front"
+      ],
+      "shape": "pods"
+    },
+    {
+      "id": "control-panel",
+      "name_ar": "لوحة تحكم EHK",
+      "name_en": "EHK control panel",
+      "category": "lighting",
+      "slot": "interior_floor",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        0.24,
+        0.1,
+        0.16
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-control-panel.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "interior_floor"
+      ],
+      "shape": "panel"
+    },
+    {
+      "id": "harness",
+      "name_ar": "ضفيرة أسلاك EHK",
+      "name_en": "EHK wiring harness",
+      "category": "lighting",
+      "slot": "interior_floor",
+      "fits": [
+        "wrangler",
+        "lc76",
+        "patrol-y62",
+        "hilux",
+        "f150",
+        "tank-300"
+      ],
+      "size": [
+        0.3,
+        0.14,
+        0.3
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-harness.jpg",
+      "price": null,
+      "install_minutes": null,
+      "excludes": [
+        "interior_floor"
+      ],
+      "shape": "harness"
+    },
+    {
+      "id": "overland-build",
+      "name_ar": "بناء أوفرلاند كامل",
+      "name_en": "Full overlanding build",
+      "category": "service",
+      "slot": null,
+      "fits": [
+        "wrangler"
+      ],
+      "size": [
+        0,
+        0,
+        0
+      ],
+      "glb": "",
+      "thumb": "img/garage-thumb-overland-build.jpg",
+      "price": null,
+      "install_minutes": null,
+      "shape": "box"
+    }
+  ]
+}
