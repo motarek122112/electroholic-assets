@@ -16,3 +16,11 @@ border:1px solid rgba(255,255,255,.08)}
 .eh-products{inset-block:calc(var(--header-h) + 112px) auto;max-height:calc(100% - var(--header-h) - 132px);width:320px}
 .eh-products__list{overflow-y:auto;min-height:0}
 .eh-prodcard__thumb{width:72px;height:72px;flex:none}
+
+/* Chip row: never clip a chip. Wrap to a second line, flush start. */
+.eh-panel.eh-vehicles{display:flex;flex-wrap:wrap;overflow:visible;gap:6px}
+.eh-panel.eh-vehicles button{flex:0 0 auto}
+/* Two filter rows must read as two different things. */
+.eh-products__tabs{border-bottom:none;background:transparent}
+.eh-products__tabs button{border:1px solid transparent;border-radius:8px;opacity:.75}
+.eh-products__tabs button.is-on{background:color-mix(in srgb,var(--sand) 14%,transparent);border-color:color-mix(in srgb,var(--sand) 40%,transparent);opacity:1}
